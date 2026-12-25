@@ -1,10 +1,30 @@
+
 <div align="center">
 
-# Hi 👋, I'm Subalakshmi K
+# 👋 Hi, I'm Subalakshmi K
 
-### 🚀 Cloud & DevOps Enthusiast | Web Developer | Python Developer
+### 💻 Cloud & DevOps Enthusiast | Linux Administrator | Python Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Linux+%7C+AWS+%7C+Docker+%7C+Jenkins;DevOps+Automation+Enthusiast;MERN+Stack+Developer;Always+Learning+Something+New+🚀" />
+### 🚀 Building Smart Infrastructure Through Automation
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=800&lines=Cloud+%26+DevOps+Enthusiast;Linux+System+Administrator;Python+Developer;Full+Stack+Web+Developer;Infrastructure+Automation+Enthusiast" />
+
+<p>
+<a href="https://github.com/subalakshmi-817">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:subalakshmikumar817@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/suba-lakshmi-804126329">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://subalakshmi-817.github.io/portfolio-/">
+<img src="https://img.shields.io/badge/Portfolio-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=subalakshmi-817&label=PROFILE+VISITORS&color=00BFA6&style=for-the-badge"/>
 
 </div>
 
@@ -12,126 +32,288 @@
 
 ## 👩‍💻 About Me
 
-🎓 B.E Computer Science Engineering (CGPA: **9.3**)
+Hello! I'm **Subalakshmi K**, a passionate Computer Science Engineering student interested in Cloud Computing, DevOps, Linux Administration and Software Development.
 
-☁️ Passionate about **Cloud Computing & DevOps**
+- 🎓 B.E. Computer Science and Engineering
+- 🏫 Sree Sakthi Engineering College
+- 🎯 Anna University
+- 📊 Academic CGPA: 9.3
+- 📍 Coimbatore, Tamil Nadu, India
+- ☁️ Interested in Cloud Computing and DevOps Engineering
+- 🐧 Passionate about Linux System Administration
+- 🐍 Python Developer
+- 🌐 Full Stack Web Development Enthusiast
+- ⚙️ Interested in CI/CD, Infrastructure Automation and Monitoring
+- 🚀 Focused on building real-world technical projects.
 
-🐧 Linux Automation Enthusiast
-
-🐍 Python Developer
-
-⚛️ MERN Stack Developer
-
-🌱 Currently Learning **Jenkins • Docker • Kubernetes • CI/CD • AWS**
+**My Career Goal:** To become a skilled Cloud & DevOps Engineer and build scalable, automated and reliable infrastructure systems.
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Technical Skills
 
 ### ☁️ Cloud & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,jenkins,linux,bash,git,github,prometheus,grafana" />
+<img src="https://skillicons.dev/icons?i=aws,docker,jenkins,linux,bash,git,github"/>
 </p>
 
-### 💻 Programming
+- Linux System Administration
+- Docker & Containerization
+- Jenkins CI/CD
+- Git & GitHub
+- Infrastructure Automation
+- Prometheus & Grafana Monitoring
+- AWS Cloud Fundamentals
+
+### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp"/>
 </p>
+
+- Python
+- Java
+- C
+- C++
 
 ### 🌐 Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,flask" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,flask"/>
 </p>
+
+- HTML5 & CSS3
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- Flask
 
 ### 🗄️ Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase"/>
 </p>
 
-### 🛠 Tools
+- MongoDB
+- MySQL
+- Supabase
+
+### 🔧 Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,postman,github" />
+<img src="https://skillicons.dev/icons?i=vscode,postman,git,github,linux,docker"/>
 </p>
+
+- Visual Studio Code
+- Git & GitHub
+- Postman
+- Ubuntu
+- Jenkins
+- Docker
 
 ---
 
-# 🔥 DevOps Tools
+## 🚀 Featured Projects
 
-<p align="center">
+### 1. 🤖 SmartOps AI
+**AI-Powered Linux Infrastructure Monitoring System**
 
-<img src="https://skillicons.dev/icons?i=linux" width="55"/>
-<img src="https://skillicons.dev/icons?i=docker" width="55"/>
-<img src="https://skillicons.dev/icons?i=jenkins" width="55"/>
-<img src="https://skillicons.dev/icons?i=aws" width="55"/>
-<img src="https://skillicons.dev/icons?i=git" width="55"/>
-<img src="https://skillicons.dev/icons?i=github" width="55"/>
-<img src="https://skillicons.dev/icons?i=bash" width="55"/>
+Technologies: Python, Flask, React, Docker, Prometheus, Grafana, Ollama.
 
-</p>
+- Monitors Linux system performance.
+- Tracks CPU, memory and system health.
+- Integrates monitoring dashboards.
+- Provides AI-powered infrastructure recommendations.
+
+### 2. ⚙️ Self-Healing Linux Infrastructure Automation
+
+Technologies: Linux, Python, Bash, Shell Scripting.
+
+- Automatically detects Linux service failures.
+- Performs automated service recovery.
+- Monitors infrastructure health.
+- Reduces manual system administration tasks.
+
+### 3. 📊 Automated Log Monitoring & Alert System
+
+Technologies: Linux, Python, Bash, Shell Scripting.
+
+- Monitors system log files.
+- Identifies errors and suspicious activities.
+- Generates automated alerts.
+- Helps administrators identify system issues.
+
+### 4. 💻 System Health Monitoring
+
+Technologies: Python, Linux, Bash.
+
+- Monitors CPU utilization.
+- Tracks memory usage.
+- Checks disk space.
+- Monitors network information.
+- Generates system health reports.
+
+### 5. 🔄 Jenkins CI/CD Automation
+
+Technologies: Jenkins, GitHub, Docker, Linux.
+
+- GitHub integration with Jenkins.
+- Automated CI/CD pipelines.
+- Docker-based deployment.
+- Blue-Green deployment.
+- Automated rollback concepts.
+- Container monitoring.
+
+### 6. 🎓 AI Internship Recommendation System
+
+Technologies: React, Supabase, AI.
+
+- Student portal.
+- Recruiter portal.
+- Internship recommendation features.
+- Student profile management.
+- Database integration.
+
+### 7. 📈 Student Performance Prediction
+
+Technologies: Python, Pandas, Scikit-learn, Streamlit.
+
+- Predicts student academic performance.
+- Implements Machine Learning regression models.
+- Compares model performance.
+- Uses Random Forest and other ML algorithms.
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Certifications
 
-<p align="center">
+- ☁️ Cloud Computing – NPTEL
+- ☁️ AWS Cloud Foundations – VEI Technology
+- 🐍 Python Programming – IIT Bombay Spoken Tutorial
+- 💻 C Programming – IIT Bombay Spoken Tutorial
+- 💻 C++ Programming – IIT Bombay Spoken Tutorial
+- 🐧 Cloud Infrastructure Analyst – Skill India Digital Hub
+- 🔐 Cloud Security Analyst – Skill India Digital Hub
+- 🌐 MERN Stack Development – VEI Technology
+- 📊 Data Analytics – Novi Tech
+- 🤖 Generative AI – Simplilearn
+
+---
+
+## 💼 Internship Experience
+
+### Linux System Administration & DevOps Intern
+**Ayantrix Solution**
+
+- Learning Linux system administration.
+- Working with DevOps tools and technologies.
+- Exploring automation and deployment workflows.
+- Developing practical infrastructure management skills.
+
+---
+
+## 📚 Currently Learning
+
+- ☁️ AWS Cloud Computing
+- 🐳 Docker & Containerization
+- ⚙️ Jenkins CI/CD
+- 🐧 Advanced Linux Administration
+- 🚀 Kubernetes
+- 🔄 DevOps Automation
+- 📊 Prometheus & Grafana
+- 🔐 Cloud Infrastructure & Security
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=subalakshmi-817&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=subalakshmi-817&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
 
----
+## 💻 Most Used Languages
 
-## 📈 Most Used Languages
-
-<p align="center">
+<div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subalakshmi-817&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=subalakshmi-817&theme=tokyonight&no-frame=true&row=1&column=6"/>
+
+</div>
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=subalakshmi-817&theme=tokyo-night&hide_border=true"/>
+
+</div>
 
 ---
 
-## 🏆 GitHub Trophy
+## 🌐 My Portfolio
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=subalakshmi-817&theme=algolia&no-frame=true&row=1&column=6"/>
+### 💻 Explore My Work
 
-</p>
+<a href="https://subalakshmi-817.github.io/portfolio-/">
+
+<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+
+</a>
+
+</div>
 
 ---
 
-## 🌐 Connect with Me
+## 📬 Connect With Me
 
-<p align="center">
+<div align="center">
 
-<a href="YOUR_LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="mailto:subalakshmikumar817@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/suba-lakshmi-804126329">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/subalakshmi-817">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="YOUR_PORTFOLIO">
-<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+<a href="https://subalakshmi-817.github.io/portfolio-/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-</p>
+</div>
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### 💡 My Philosophy
 
 *"Automating today for a smarter tomorrow."* 🚀
 
+**Building | Learning | Automating | Innovating**
+
+⭐ Thanks for visiting my GitHub profile!
+
+Made with ❤️ by **Subalakshmi K**
+
 </div>
+
