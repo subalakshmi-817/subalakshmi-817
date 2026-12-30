@@ -30,20 +30,6 @@
 
 ---
 
-<div align="center">
-
-<h2>🚀 MY CLOUD & DEVOPS JOURNEY</h2>
-
-<img
-src="https://raw.githubusercontent.com/subalakshmi-817/subalakshmi-817/main/subalakshmi-devops-intro.gif"
-width="25%"
-alt="Subalakshmi Cloud and DevOps Animated Introduction"
-/>
-
-<h3>☁️ Learn • Build • Automate • Innovate</h3>
-
-</div>
-
 ## 👩‍💻 About Me
 
 Hello! I'm **Subalakshmi K**, a passionate Computer Science Engineering student interested in Cloud Computing, DevOps, Linux Administration and Software Development.
