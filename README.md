@@ -36,7 +36,7 @@
 
 <img
 src="https://raw.githubusercontent.com/subalakshmi-817/subalakshmi-817/main/subalakshmi-devops-intro.gif"
-width="50%"
+width="25%"
 alt="Subalakshmi Cloud and DevOps Animated Introduction"
 />
 
