@@ -245,7 +245,17 @@ Technologies: Python, Pandas, Scikit-learn, Streamlit.
 
 </div>
 
-## 🏆 GitHub Trophies
+## 🏆  My GitHub Trophies
+
+<div align="center">
+  
+<img
+src="https://gitshine.com/trophy?username=subalakshmi-817&theme=onestar"
+width="100%"
+alt="Subalakshmi GitHub Trophies"
+/>
+
+</div>
 
 <div align="center">
 
