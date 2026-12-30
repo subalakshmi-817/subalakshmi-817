@@ -257,12 +257,6 @@ alt="Subalakshmi GitHub Trophies"
 
 </div>
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=subalakshmi-817&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
-
 
 ## 🐍 MY GITHUB CONTRIBUTION SNAKE
 
