@@ -241,8 +241,6 @@ alt="Subalakshmi GitHub Statistics"
 
 ## 💻 Most Used Languages
 
-## 💻 Most Used Languages
-
 <div align="center">
 
 <img
