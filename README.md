@@ -233,7 +233,7 @@ Technologies: Python, Pandas, Scikit-learn, Streamlit.
 
 <img
 src="https://streak-stats.demolab.com/?user=subalakshmi-817&theme=tokyonight&hide_border=true"
-width="75%"
+width="65%"
 alt="Subalakshmi GitHub Statistics"
 />
 
@@ -244,13 +244,12 @@ alt="Subalakshmi GitHub Statistics"
 <div align="center">
 
 <img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=subalakshmi-817&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=subalakshmi-817&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
 width="65%"
 alt="Subalakshmi Most Used Languages"
 />
 
 </div>
-
 ## 🏆  My GitHub Trophies
 
 <div align="center">
