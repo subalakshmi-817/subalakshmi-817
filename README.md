@@ -241,9 +241,15 @@ alt="Subalakshmi GitHub Statistics"
 
 ## 💻 Most Used Languages
 
+## 💻 Most Used Languages
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subalakshmi-817&layout=compact&theme=tokyonight&hide_border=true"/>
+<img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=subalakshmi-817&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
+width="65%"
+alt="Subalakshmi Most Used Languages"
+/>
 
 </div>
 
