@@ -239,26 +239,36 @@ alt="Subalakshmi GitHub Statistics"
 
 </div>
 
-
-## 🧠 MY CODING PERFORMANCE
+## 🟠 LEETCODE PROGRESS
 
 <div align="center">
-
-### LeetCode • CodeChef • HackerRank
-
-<a href="PROFILE_URL_FROM_GENERATOR">
-  <img
-    src="IMAGE_URL_FROM_GENERATOR"
-    alt="Subalakshmi's Coding Platform Statistics"
-    width="90%"
-  />
-</a>
-
-**Practice • Progress • Consistency**
+<img
+src="https://leetcode-stats.tashif.codes/supriyakumar817/stats/svg?theme=dark"
+width="85%"
+alt="LeetCode Statistics"
+/>
 
 </div>
 
+## 🍴 CODECHEF PROFILE
 
+<div align="center">
+
+<a href="https://www.codechef.com/users/suba_kumar817">
+  <img src="https://img.shields.io/badge/CodeChef-View%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+</div>
+
+## 🟢 HACKERRANK PROFILE
+
+<div align="center">
+
+<a href="https://www.hackerrank.com/profile/subalakshmikumar817">
+  <img src="https://img.shields.io/badge/HackerRank-View%20Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+</a>
+
+</div>
 
 ## 💻 Most Used Languages
 
