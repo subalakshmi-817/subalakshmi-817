@@ -260,15 +260,20 @@ alt="LeetCode Statistics"
 
 </div>
 
-## 🟢 HACKERRANK PROFILE
+
+## 🟢 HACKERRANK CODING PROFILE
 
 <div align="center">
 
 <a href="https://www.hackerrank.com/profile/subalakshmikumar817">
-  <img src="https://img.shields.io/badge/HackerRank-View%20Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+  <img
+    src="https://img.shields.io/badge/HackerRank-View%20My%20Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"
+    alt="HackerRank Profile"
+  />
 </a>
 
 </div>
+
 
 ## 💻 Most Used Languages
 
