@@ -239,6 +239,29 @@ alt="Subalakshmi GitHub Statistics"
 
 </div>
 
+<div align="center">
+
+## 🧠 MY CODING PERFORMANCE
+
+<p>
+  <b>LeetCode • CodeChef • HackerRank</b>
+</p>
+
+<a href="https://crackalgo.in/u?leetcode=supriyakumar817&codechef=suba_kumar817&hackerrank=subalakshmikumar817">
+  <img
+    src="https://crackalgo.in/api/widget/stats?leetcode=supriyakumar817&codechef=suba_kumar817&hackerrank=subalakshmikumar817"
+    alt="Subalakshmi Coding Statistics - LeetCode, CodeChef and HackerRank"
+    width="90%"
+  />
+</a>
+
+<p>
+  <i>Consistent Practice • Problem Solving • Continuous Learning</i>
+</p>
+
+</div>
+
+
 ## 💻 Most Used Languages
 
 <div align="center">
