@@ -244,7 +244,7 @@ alt="Subalakshmi GitHub Statistics"
 <div align="center">
 <img
 src="https://leetcode-stats.tashif.codes/supriyakumar817/stats/svg?theme=dark"
-width="85%"
+width="65%"
 alt="LeetCode Statistics"
 />
 
