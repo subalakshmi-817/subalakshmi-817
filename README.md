@@ -239,27 +239,25 @@ alt="Subalakshmi GitHub Statistics"
 
 </div>
 
-<div align="center">
 
 ## 🧠 MY CODING PERFORMANCE
 
-<p>
-  <b>LeetCode • CodeChef • HackerRank</b>
-</p>
+<div align="center">
 
-<a href="https://crackalgo.in/u?leetcode=supriyakumar817&codechef=suba_kumar817&hackerrank=subalakshmikumar817">
+### LeetCode • CodeChef • HackerRank
+
+<a href="PROFILE_URL_FROM_GENERATOR">
   <img
-    src="https://crackalgo.in/api/widget/stats?leetcode=supriyakumar817&codechef=suba_kumar817&hackerrank=subalakshmikumar817"
-    alt="Subalakshmi Coding Statistics - LeetCode, CodeChef and HackerRank"
+    src="IMAGE_URL_FROM_GENERATOR"
+    alt="Subalakshmi's Coding Platform Statistics"
     width="90%"
   />
 </a>
 
-<p>
-  <i>Consistent Practice • Problem Solving • Continuous Learning</i>
-</p>
+**Practice • Progress • Consistency**
 
 </div>
+
 
 
 ## 💻 Most Used Languages
@@ -273,6 +271,7 @@ alt="Subalakshmi Most Used Languages"
 />
 
 </div>
+
 ## 🏆  My GitHub Trophies
 
 <div align="center">
